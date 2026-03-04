@@ -5,15 +5,14 @@ define('DB_USER', 'root');
 define('DB_PASS', '');
 define('DB_NAME', 'kutubxona_db');
 
-// Ma'lumotlar bazasiga ulanish
+
 $conn = mysqli_connect(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
-// Ulanishni tekshirish
+
 if (!$conn) {
     die("Ulanishda xatolik: " . mysqli_connect_error());
 }
 
-// UTF-8 kodlashni o'rnatish
 mysqli_set_charset($conn, "utf8");
 
 // Sessiyani boshlash
